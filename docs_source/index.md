@@ -6,8 +6,10 @@ and publishes it on the [reports website](https://learningcircuitslab.github.io/
 with a calendar to choose the day.
 
 A report has an **Overview** tab (corridor plot of the last days, TV report,
-trials per training stage, trials and performance of the last days, box
-occupancy, performance of the cohort), one tab per **subject** (training
+trials per training stage, trials and performance of the last days,
+win-stay / lose-switch and bias of each mouse in the last 48 hours, box
+occupancy with who follows whom, performance of the cohort by day and
+through the trials of each training stage), one tab per **subject** (training
 history and the session of the day) and a **Problems** tab listing anything
 that could not be drawn. A separate report shows the temperature and humidity
 of the room.
