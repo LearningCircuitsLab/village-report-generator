@@ -6,8 +6,7 @@
         "NUO080",
         "NUO081",
         "NUO082",
-        "NUO083",
-        "NUO087"
+        "NUO083"
     ],
     "general_template": "visual_and_COT_quarto_general_template.txt",
     "subject_template": "visual_and_COT_quarto_subject_template.txt"
