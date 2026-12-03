@@ -10,7 +10,9 @@ with a calendar to choose the day.
 
 - **Overview** tab: corridor plot of the last days, TV report (detections,
   sessions, water and weight), trials per training stage, trials and
-  performance of the last days, box occupancy, performance of the cohort.
+  performance of the last days, win-stay / lose-switch and bias of each
+  mouse in the last 48 hours, box occupancy with who follows whom,
+  performance of the cohort by day and through the trials of each stage.
 - One tab per **subject**: the sessions of the day (with links to the same
   subject on the previous and next days) and the training history.
 - **Problems** tab: everything that could not be drawn.
