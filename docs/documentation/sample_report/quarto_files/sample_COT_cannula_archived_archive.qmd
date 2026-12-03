@@ -189,7 +189,13 @@ show(overview.trials_by_stage_table(df))
 show(overview.last_days_table(df, n_days=3))
 ```
 
-Behavioral Box occupancy and training times heatmap
+Strategies of each mouse in the last 48 hours: win-stay / lose-switch, and side or alternation bias
+```{python}
+#| label: strategies_of_each_mouse
+show(overview.strategies_figure(df, hours=48))
+```
+
+Behavioral Box occupancy, training times, and who follows whom (an arrow from A to B: B started a session right after A)
 ```{python}
 #| label: box_occupancy_and_training_times
 show(overview.box_occupancy_figure(df))
@@ -199,6 +205,12 @@ Overall number of trials and performance for the whole training cohort
 ```{python}
 #| label: overall_trials_and_performance
 show(overview.cohort_trials_and_performance_figure(df))
+```
+
+Performance through the trials of each training stage: the mean of the mice (thick, with its 95% CI) and each mouse (thin)
+```{python}
+#| label: performance_in_each_stage
+show(overview.stage_performance_figure(df, bin_size=100))
 ```
 
 # NUO001
