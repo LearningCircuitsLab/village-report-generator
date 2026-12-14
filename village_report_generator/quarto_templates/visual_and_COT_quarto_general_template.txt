@@ -212,3 +212,9 @@ Performance through the trials of each training stage: the mean of the mice (thi
 #| label: performance_in_each_stage
 show(overview.stage_performance_figure(df, bin_size=100))
 ```
+
+Choices by tones: how often each mouse goes left, from the hard trials with the fewest to the most low tones (blue) and high tones (red). A flat line: the mouse does not use that kind of tones
+```{python}
+#| label: choices_by_tones
+show(overview.tone_choices_figure(df))
+```
