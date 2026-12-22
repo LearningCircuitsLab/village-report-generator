@@ -306,32 +306,33 @@ data-aria-dark="Switch to auto color mode">
 </span><span data-line="147"><span class="s2">&lt;meta charset="utf-8"&gt;</span>
 </span><span data-line="148"><span class="s2">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</span>
 </span><span data-line="149"><span class="s2">&lt;title&gt;Training Village Reports&lt;/title&gt;</span>
-</span><span data-line="150"><span class="si">{</span><span class="n">STYLE</span><span class="si">}</span>
-</span><span data-line="151"><span class="s2">&lt;/head&gt;</span>
-</span><span data-line="152"><span class="s2">&lt;body&gt;</span>
-</span><span data-line="153"><span class="s2">&lt;header&gt;</span>
-</span><span data-line="154"><span class="s2">  &lt;h1&gt;Training Village Reports&lt;/h1&gt;</span>
-</span><span data-line="155"><span class="s2">  &lt;img src="assets/logo.png" alt="Village Report Logo" style="width: 150px; height: auto;"&gt;</span>
-</span><span data-line="156"><span class="s2">&lt;/header&gt;</span>
-</span><span data-line="157"><span class="s2">&lt;main&gt;</span>
-</span><span data-line="158"><span class="s2">  &lt;p class="intro" style="font-size: 18px;"&gt;Click a day of a calendar to open its report.&lt;/p&gt;</span>
-</span><span data-line="159"><span class="s2">  &lt;p class="intro"&gt;For more information, visit the</span>
-</span><span data-line="160"><span class="s2">    &lt;a href="https://github.com/LearningCircuitsLab/village-report-generator"&gt;Github repo&lt;/a&gt; and the</span>
-</span><span data-line="161"><span class="s2">    &lt;a href="documentation/"&gt;documentation&lt;/a&gt;.&lt;/p&gt;</span>
-</span><span data-line="162"><span class="s2">  &lt;p class="intro"&gt;Check out the</span>
-</span><span data-line="163"><span class="s2">    &lt;a href="temperature_and_humidity/temperature_and_humidity.html"&gt;Temperature and Humidity Reports&lt;/a&gt;.&lt;/p&gt;</span>
-</span><span data-line="164"><span class="s2">  </span><span class="si">{</span><span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">body</span><span class="p">)</span><span class="si">}</span>
-</span><span data-line="165"><span class="s2">&lt;/main&gt;</span>
-</span><span data-line="166"><span class="s2">&lt;/body&gt;</span>
-</span><span data-line="167"><span class="s2">&lt;/html&gt;</span>
-</span><span data-line="168"><span class="s2">"""</span>
-</span><span data-line="169">    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">docs_path</span><span class="p">,</span> <span class="s2">"index.html"</span><span class="p">),</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">index_file</span><span class="p">:</span>
-</span><span data-line="170">        <span class="n">index_file</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">index_content</span><span class="p">)</span></div>
+</span><span data-line="150"><span class="s2">&lt;link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;📊&lt;/text&gt;&lt;/svg&gt;"&gt;</span>
+</span><span data-line="151"><span class="si">{</span><span class="n">STYLE</span><span class="si">}</span>
+</span><span data-line="152"><span class="s2">&lt;/head&gt;</span>
+</span><span data-line="153"><span class="s2">&lt;body&gt;</span>
+</span><span data-line="154"><span class="s2">&lt;header&gt;</span>
+</span><span data-line="155"><span class="s2">  &lt;h1&gt;Training Village Reports&lt;/h1&gt;</span>
+</span><span data-line="156"><span class="s2">  &lt;img src="assets/logo.png" alt="Village Report Logo" style="width: 150px; height: auto;"&gt;</span>
+</span><span data-line="157"><span class="s2">&lt;/header&gt;</span>
+</span><span data-line="158"><span class="s2">&lt;main&gt;</span>
+</span><span data-line="159"><span class="s2">  &lt;p class="intro" style="font-size: 18px;"&gt;Click a day of a calendar to open its report.&lt;/p&gt;</span>
+</span><span data-line="160"><span class="s2">  &lt;p class="intro"&gt;For more information, visit the</span>
+</span><span data-line="161"><span class="s2">    &lt;a href="https://github.com/LearningCircuitsLab/village-report-generator"&gt;Github repo&lt;/a&gt; and the</span>
+</span><span data-line="162"><span class="s2">    &lt;a href="documentation/"&gt;documentation&lt;/a&gt;.&lt;/p&gt;</span>
+</span><span data-line="163"><span class="s2">  &lt;p class="intro"&gt;Check out the</span>
+</span><span data-line="164"><span class="s2">    &lt;a href="temperature_and_humidity/temperature_and_humidity.html"&gt;Temperature and Humidity Reports&lt;/a&gt;.&lt;/p&gt;</span>
+</span><span data-line="165"><span class="s2">  </span><span class="si">{</span><span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">body</span><span class="p">)</span><span class="si">}</span>
+</span><span data-line="166"><span class="s2">&lt;/main&gt;</span>
+</span><span data-line="167"><span class="s2">&lt;/body&gt;</span>
+</span><span data-line="168"><span class="s2">&lt;/html&gt;</span>
+</span><span data-line="169"><span class="s2">"""</span>
+</span><span data-line="170">    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">docs_path</span><span class="p">,</span> <span class="s2">"index.html"</span><span class="p">),</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">index_file</span><span class="p">:</span>
+</span><span data-line="171">        <span class="n">index_file</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">index_content</span><span class="p">)</span></div>
 
-</span><span data-line="171">
 </span><span data-line="172">
-</span><span data-line="173"><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
-</span><span data-line="174">    <span class="n">generate_index_html_with_calendar</span><span class="p">()</span>
+</span><span data-line="173">
+</span><span data-line="174"><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
+</span><span data-line="175">    <span class="n">generate_index_html_with_calendar</span><span class="p">()</span>
 </span></pre></div>
         </article><button class="back-to-top" type="button">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
