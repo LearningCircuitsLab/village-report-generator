@@ -1,0 +1,22 @@
+{
+    "project_name": "COT_hm3_local_injection_data",
+    "subjects": [
+        "NUO090",
+        "NUO091",
+        "NUO092",
+        "NUO093",
+        "NUO094",
+        "NUO095",
+        "NUO096",
+        "NUO097",
+        "NUO098",
+        "NUO099",
+        "NUO100",
+        "NUO101",   
+        "NUO102",
+        "NUO103",
+        "NUO104"
+    ],
+    "general_template": "visual_and_COT_quarto_general_template.txt",
+    "subject_template": "visual_and_COT_quarto_subject_template.txt"
+}
